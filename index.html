@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Tareas Mejorado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <h1>Gestor de Tareas</h1>
+
+        <div class="header-actions">
+            <input id="searchInput" type="text" placeholder="Buscar tareas...">
+
+            <button id="toggleTheme">🌙/☀️</button>
+
+            <div class="export-buttons">
+                <button id="exportJSON">Exportar JSON</button>
+                <button id="exportCSV">Exportar CSV</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="app-container">
+
+        <!-- Formulario -->
+        <section class="task-form">
+            <input id="taskInput" type="text" placeholder="Nueva tarea...">
+
+            <select id="categoryInput">
+                <option value="General">General</option>
+                <option value="Trabajo">Trabajo</option>
+                <option value="Casa">Casa</option>
+                <option value="Estudios">Estudios</option>
+                <option value="Urgente">Urgente</option>
+            </select>
+
+            <button id="addTask">Agregar</button>
+        </section>
+
+        <!-- Lista -->
+        <ul id="taskList" class="task-list"></ul>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
